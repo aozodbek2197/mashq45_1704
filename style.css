@@ -1,0 +1,21 @@
+/* 1-mashq */
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* 2-mashq */
+body {
+    background-position: center;
+}
+/* 3-mashq */
+p {
+    text-transform: uppercase;
+}
+/* 4-mashq */
+h1 {
+    letter-spacing: 5px;
+}
+/* 5-mashq */
+p {
+    line-height: 1.8;
+}
